@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meine Webseite</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    /* Timeline Styles */
+    .timeline {
+      position: relative;
+      margin: 50px auto;
+      padding: 20px 0;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background-color: #333;
+      transform: translateX(-50%);
+    }
+    .timeline-item {
+      position: relative;
+      width: 45%;
+      padding: 20px;
+    }
+    .timeline-item:nth-child(odd) {
+      left: 0;
+      text-align: right;
+    }
+    .timeline-item:nth-child(even) {
+      left: 55%;
+      text-align: left;
+    }
+    .timeline-icon {
+      position: absolute;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #fff;
+      border: 3px solid #333;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    @media (max-width: 768px) {
+      .timeline-item {
+        width: 100%;
+        left: 0 !important;
+        text-align: left;
+        margin-bottom: 40px;
+      }
+      .timeline::before {
+        left: 20px;
+      }
+      .timeline-icon {
+        left: 20px;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header mit Navigation -->
+  <header class="bg-dark text-white py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <h1 class="h3">Meine Webseite</h1>
+      <nav>
+        <ul class="nav">
+          <li class="nav-item"><a class="nav-link text-white" href="index.html">Start</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="seite1.html">Seite 1</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="seite2.html">Seite 2</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="seite3.html">Seite 3</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Kopfbereich -->
+  <section class="bg-light text-center py-5">
+    <div class="container">
+      <h2>Willkommen auf meiner Webseite</h2>
+      <p class="lead">Hier findest du meine Timeline und weitere Inhalte.</p>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="timeline container">
+    <!-- Punkt 1 -->
+    <div class="timeline-item">
+      <div class="timeline-icon"><i class="bi bi-circle-fill"></i></div>
+      <div class="card shadow">
+        <div class="card-body">
+          <h5 class="card-title">Startpunkt</h5>
+          <p class="card-text">Beschreibung und <a href="#">Link</a></p>
+        </div>
+      </div>
+    </div>
+    <!-- Punkt 2 -->
+    <div class="timeline-item">
+      <div class="timeline-icon"><i class="bi bi-circle-fill"></i></div>
+      <div class="card shadow">
+        <div class="card-body">
+          <h5 class="card-title">Nächster Schritt</h5>
+          <p class="card-text">Weitere Infos und <a href="#">Link</a></p>
+        </div>
+      </div>
+    </div>
+    <!-- Punkt 3 -->
+    <div class="timeline-item">
+      <div class="timeline-icon"><i class="bi bi-circle-fill"></i></div>
+      <div class="card shadow">
+        <div class="card-body">
+          <h5 class="card-title">Ziel erreicht</h5>
+          <p class="card-text">Abschluss und <a href="#">Link</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+``
